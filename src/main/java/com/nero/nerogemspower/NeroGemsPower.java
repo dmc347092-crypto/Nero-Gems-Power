@@ -9,6 +9,8 @@ public class NeroGemsPower implements ModInitializer {
     @Override
     public void onInitialize() {
         GemItems.initialize();
+        GemCreativeTab.initialize();
+
         System.out.println("Nero Gems power loaded!");
     }
 }
