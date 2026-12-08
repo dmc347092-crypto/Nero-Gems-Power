@@ -1,1 +1,20 @@
-
+{
+  "schemaVersion": 1,
+  "id": "nerogemspower",
+  "version": "${version}",
+  "name": "𝗡𝗲𝗿𝗼 𝗚𝗲𝗺𝘀 𝗽𝗼𝘄𝗲𝗿",
+  "description": "𝗺𝗮𝗱𝗲 𝗯𝘆 𝗻𝗲𝗿𝗼",
+  "authors": ["nero"],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.nero.nerogemspower.NeroGemsPower"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
