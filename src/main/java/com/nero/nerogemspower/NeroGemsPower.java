@@ -1,1 +1,13 @@
+package com.nero.nerogemspower;
 
+import net.fabricmc.api.ModInitializer;
+
+public class NeroGemsPower implements ModInitializer {
+
+    public static final String MOD_ID = "nerogemspower";
+
+    @Override
+    public void onInitialize() {
+        System.out.println("Nero Gems power loaded!");
+    }
+}
