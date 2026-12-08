@@ -12,6 +12,7 @@ public class NeroGemsPower implements ModInitializer {
         GemCreativeTab.initialize();
         GemEffects.initialize();
         GemPlayerColors.initialize();
+        GemDropEffects.initialize();
 
         System.out.println("Nero Gems power loaded!");
     }
