@@ -1,1 +1,8 @@
-
+{
+  "item.nerogemspower.gem_red": "Red Gem",
+  "item.nerogemspower.gem_black": "Black Gem",
+  "item.nerogemspower.gem_blue": "Blue Gem",
+  "item.nerogemspower.gem_green": "Green Gem",
+  "item.nerogemspower.gem_yellow": "Yellow Gem",
+  "itemGroup.nerogemspower.nero_gems": "Nero Gems"
+}
